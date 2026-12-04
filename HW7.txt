@@ -1,0 +1,4 @@
+Сайт: https://dom1-eight.vercel.app (https://dom1-eight.vercel.app/)
+Вход в кабинет: https://dom1-eight.vercel.app/login
+Демо-кабинет: https://dom1-eight.vercel.app/cabinet
+Репозиторий: https://github.com/Dante218A/dom1
