@@ -1,0 +1,9 @@
+https://github.com/Dante218A/dom1/blob/main/WHAT_I_DID.txt - что я сделал
+https://dom1-eight.vercel.app - сайт
+
+Страница: https://dom1-eight.vercel.app/login - тестовый вход, можно посмотреть как выглядит панели управления пользователя
+Email: test.client@example.com
+пароль - 123456789
+
+можно и под собой зайти
+админ панель могу фото предоставить 
