@@ -1,0 +1,9 @@
+Репозиторий: 
+https://github.com/Dante218A/dom1
+
+README с API, описанием ассистента и скриншотами: 
+https://github.com/Dante218A/dom1/blob/main/README.md
+
+Сайт: https://dom1-eight.vercel.app
+
+что сделал: https://github.com/Dante218A/dom1/blob/main/WHAT_I_DID.txt
